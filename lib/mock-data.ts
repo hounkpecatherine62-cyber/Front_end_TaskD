@@ -216,8 +216,8 @@ export const MOCK_OFFERS: OfferItem[] = [
     description:
       'Refonte complète de notre plateforme vitrine et espace client responsive avec intégration des maquettes Figma, optimisation SEO et tableau de bord analytique.',
     thumbnail: '/images/offer-1.jpg',
-    budgetMin: 30000,
-    budgetMax: 60000,
+    budgetMin: 40000,
+    budgetMax: 80000,
     currency: 'XOF',
     deadline: '15 Janvier 2023',
     availableTasksCount: 3,
